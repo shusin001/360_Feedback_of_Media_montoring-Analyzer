@@ -1,0 +1,11 @@
+Flask
+pymongo
+python-dotenv
+certifi
+werkzeug
+transformers
+torch
+numpy
+requests
+beautifulsoup4
+feedparser
